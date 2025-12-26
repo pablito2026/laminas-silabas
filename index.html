@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Láminas y Sílabas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="title">Lámina</h1>
+
+    <div class="status">
+      <span id="progress">0/0</span>
+
+      <!-- Botón de ayuda visual -->
+      <button id="helpBtn" type="button" title="Ayuda visual">💡</button>
+
+      <button id="resetBtn" type="button">Reiniciar</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section
+      class="sheet"
+      id="sheet"
+      aria-label="Lámina de objetos">
+    </section>
+
+    <aside class="sidebar" aria-label="Sílabas">
+      <h2>Sílabas</h2>
+      <p class="hint">Pulsa para oír. Arrastra al objeto correcto.</p>
+
+      <div id="syllables" class="syllables"></div>
+
+      <details class="advanced">
+        <summary>Ajustes (avanzado)</summary>
+
+        <!-- Opción: ocultar sílaba al acertar -->
+        <label class="toggle">
+          <input id="hideSolvedSyllables" type="checkbox" />
+          <span>Ocultar sílaba cuando se coloca correctamente</span>
+        </label>
+
+        <!-- Mantengo esto por si lo usas más adelante -->
+        <label class="toggle">
+          <input id="enableWordAudio" type="checkbox" />
+          <span>Habilitar audio de palabra completa (última ayuda)</span>
+        </label>
+
+        <p class="note">
+          Las ayudas visuales (💡) solo orientan: no dan la respuesta.
+        </p>
+      </details>
+
+      <div
+        id="message"
+        class="message"
+        role="status"
+        aria-live="polite">
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

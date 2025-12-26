@@ -1,0 +1,23 @@
+{
+  "title": "Lámina 01",
+  "items": [
+    { "id": "semaforo", "word": "SEMAFORO", "image": "assets/images/semaforo.png", "syllables": ["SE"], "rest": "MAFORO", "wordAudio": "assets/audio/words/SEMAFORO.wav" },
+    { "id": "tortuga", "word": "TORTUGA", "image": "assets/images/tortuga.png", "syllables": ["TOR"], "rest": "TUGA", "wordAudio": "assets/audio/words/TORTUGA.wav" },
+    { "id": "linterna", "word": "LINTERNA", "image": "assets/images/linterna.png", "syllables": ["LIN"], "rest": "TERNA", "wordAudio": "assets/audio/words/LINTERNA.wav" },
+    { "id": "farola", "word": "FAROLA", "image": "assets/images/farola.png", "syllables": ["FA"], "rest": "ROLA", "wordAudio": "assets/audio/words/FAROLA.wav" },
+    { "id": "cactus", "word": "CACTUS", "image": "assets/images/cactus.png", "syllables": ["CAC"], "rest": "TUS", "wordAudio": "assets/audio/words/CACTUS.wav" },
+    { "id": "pinguino", "word": "PINGÜINO", "image": "assets/images/pinguino.png", "syllables": ["PIN"], "rest": "GÜINO", "wordAudio": "assets/audio/words/PINGUINO.wav" },
+    { "id": "camara", "word": "CÁMARA", "image": "assets/images/camara.png", "syllables": ["CA"], "rest": "MARA", "wordAudio": "assets/audio/words/CAMARA.wav" },
+    { "id": "gato", "word": "GATO", "image": "assets/images/gato.png", "syllables": ["GA"], "rest": "TO", "wordAudio": "assets/audio/words/GATO.wav" }
+  ],
+  "syllableAudios": {
+    "TOR": "assets/audio/syllables/TOR.wav",
+    "FA": "assets/audio/syllables/FA.wav",
+    "CAC": "assets/audio/syllables/CAC.wav",
+    "LIN": "assets/audio/syllables/LIN.wav",
+    "CA": "assets/audio/syllables/CA.wav",
+    "PIN": "assets/audio/syllables/PIN.wav",
+    "GA": "assets/audio/syllables/GA.wav",
+    "SE": "assets/audio/syllables/SE.wav"
+  }
+}
